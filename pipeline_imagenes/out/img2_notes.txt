@@ -1,0 +1,4 @@
+scale_factor_wrt_original: 1.3061224489795917
+canny_thresholds: (40, 120)
+filters: Gauss(5x5, σ≈1.2), Mediana(5), Bilateral(d=7, σC=50, σS=50)
+color_spaces: HSV y LAB
