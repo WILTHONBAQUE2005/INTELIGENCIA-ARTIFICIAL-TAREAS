@@ -1,0 +1,5 @@
+timestamp,imagen,lower_H,lower_S,lower_V,upper_H,upper_S,upper_V,num_objetos,area_objetos_px,area_total_px,porcentaje_area_objetos,densidad_objetos
+2025-11-11T20:14:11,img1.jpg,0,70,50,10,255,255,8,34076,307200,11.0924,0.00002604
+2025-11-11T20:14:14,img2.jpg,0,70,50,10,255,255,7,2881,459520,0.627,0.00001523
+2025-11-11T20:14:24,img1.jpg,170,70,50,179,255,255,10,35349,307200,11.5068,0.00003255
+2025-11-11T20:14:27,img2.jpg,170,70,50,179,255,255,0,59,459520,0.0128,0.00000000
